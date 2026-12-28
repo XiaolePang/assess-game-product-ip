@@ -1,0 +1,8 @@
+# References are intentionally excluded from the public demonstration.
+references/*
+!references/.gitkeep
+.env
+.env.*
+!.env.example
+.DS_Store
+__MACOSX/
