@@ -1,0 +1,6 @@
+interface:
+  display_name: "游戏素材知识产权风险评估"
+  short_description: "跨地区核查游戏素材的商标、外观设计和著作权风险，形成法务底稿及业务建议"
+  default_prompt: "使用 $assess-game-product-ip 对我提供的游戏素材开展公开信源研究，并分别输出法务底稿和业务建议。"
+policy:
+  allow_implicit_invocation: true
